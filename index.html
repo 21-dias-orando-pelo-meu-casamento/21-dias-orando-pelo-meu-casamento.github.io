@@ -125,6 +125,12 @@ footer .aviso b{color:#fff}
   .sticky{display:flex}
 }
 </style>
+<script>
+// Teste de preço: ?oferta=b mostra a oferta B
+window.OFERTA = /[?&]oferta=b(&|$)/.test(location.search)
+  ? {preco: '14,90', valor: 14.90, link: 'https://pay.cakto.com.br/t54novj'}
+  : {preco: '9,90',  valor: 9.90,  link: 'https://pay.cakto.com.br/3b7622s_1473301'};
+</script>
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -137,7 +143,7 @@ s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
 fbq('init', '970006469376728');
 fbq('track', 'PageView');
-fbq('track', 'ViewContent', {value: 9.90, currency: 'BRL', content_name: '21 Dias Orando Pelo Meu Casamento'});
+fbq('track', 'ViewContent', {value: OFERTA.valor, currency: 'BRL', content_name: '21 Dias Orando Pelo Meu Casamento'});
 </script>
 <noscript><img height="1" width="1" style="display:none"
 src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
@@ -153,7 +159,7 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
       <p class="eyebrow">Diário de oração para esposas</p>
       <h1>Dá pra se sentir sozinha <em>dormindo do lado de alguém.</em></h1>
       <p class="lead">Quando o casamento esfria, a gente cansa de cobrar, de explicar, de esperar. O <b>21 Dias Orando Pelo Meu Casamento</b> é um lugar para levar tudo isso a Deus, em 10 minutos por dia.</p>
-      <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero começar hoje<small>R$ 9,90 · acesso imediato</small></a>
+      <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero começar hoje<small>R$ <span class="preco-txt">9,90</span> · acesso imediato</small></a>
       <p class="mini">Pagamento via Pix · PDF para imprimir ou usar no celular</p>
     </div>
     <div class="foto"><img class="capa" src="capa.jpg" alt="Capa do diário 21 Dias Orando Pelo Meu Casamento" width="640" height="909"></div>
@@ -208,7 +214,7 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
     <div class="box">
       <p class="eyebrow">Comece hoje à noite</p>
       <h2 style="margin-bottom:6px">21 Dias Orando Pelo Meu Casamento</h2>
-      <p class="preco"><small>R$</small>9,90</p>
+      <p class="preco"><small>R$</small><span class="preco-txt">9,90</span></p>
       <p style="color:var(--suave);font-size:15px">pagamento único via Pix</p>
       <ul>
         <li>Diário completo com 21 dias de oração</li>
@@ -216,7 +222,7 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
         <li>Páginas para escrever os seus pedidos</li>
         <li>Acesso imediato no seu e-mail</li>
       </ul>
-      <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero o meu diário<small>R$ 9,90 · acesso imediato</small></a>
+      <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero o meu diário<small>R$ <span class="preco-txt">9,90</span> · acesso imediato</small></a>
       <div class="extras">
         <img src="jejum.jpg" alt="Capa do Jejum de 3 Dias" loading="lazy">
         <img src="reconexao.jpg" alt="Capa dos 7 Dias de Reconexão do Casal" loading="lazy">
@@ -248,20 +254,22 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
 </footer>
 
 <div class="sticky" id="sticky">
-  <span><b>R$ 9,90</b><br>acesso imediato</span>
+  <span><b>R$ <span class="preco-txt">9,90</span></b><br>acesso imediato</span>
   <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero começar</a>
 </div>
 
 <script>
 // Repassa UTMs e outros parâmetros do anúncio para o checkout
 (function(){
+  document.querySelectorAll('.preco-txt').forEach(function(e){ e.textContent = OFERTA.preco; });
+  document.querySelectorAll('a.cta').forEach(function(a){ a.href = OFERTA.link; });
   var q = location.search.replace(/^\?/, '');
   if (q) document.querySelectorAll('a.cta').forEach(function(a){
     a.href += (a.href.indexOf('?') > -1 ? '&' : '?') + q;
   });
   document.querySelectorAll('a.cta').forEach(function(a){
     a.addEventListener('click', function(){
-      try { fbq('track', 'InitiateCheckout', {value: 9.90, currency: 'BRL', content_name: '21 Dias Orando Pelo Meu Casamento'}); } catch(e) {}
+      try { fbq('track', 'InitiateCheckout', {value: OFERTA.valor, currency: 'BRL', content_name: '21 Dias Orando Pelo Meu Casamento'}); } catch(e) {}
     });
   });
   var s = document.getElementById('sticky'), hero = document.querySelector('.hero'), of = document.getElementById('oferta');
