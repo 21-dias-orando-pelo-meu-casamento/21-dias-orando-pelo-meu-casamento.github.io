@@ -106,6 +106,36 @@ footer{background:var(--vinho-esc);color:#E9D5D2;font-size:14px;padding:34px 0 1
 footer .aviso{max-width:620px;margin:0 auto 14px;background:rgba(255,255,255,.07);border-radius:10px;padding:14px 18px}
 footer .aviso b{color:#fff}
 
+/* VERSÃO B (só com ?oferta=b) */
+.so-b{display:none}
+.vb .so-a{display:none!important}
+.vb .so-b{display:block}
+.hero-b .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero-b h1{font-size:clamp(30px,5vw,48px)}
+.hero-b .sub{font-size:20px;margin:18px 0 12px;color:var(--texto)}
+.hero-b .compl{font-size:16px;color:var(--suave);margin-bottom:22px}
+.hero-b .preco-linha{font-family:"Lora",serif;color:var(--vinho-esc);font-size:18px;margin-bottom:14px}
+.hero-b .preco-linha b{font-size:34px}
+.hero-b .preco-linha span.pg{display:block;font-family:"DM Sans",sans-serif;font-size:14px;color:var(--suave)}
+.hero-b .capa{border-radius:6px;box-shadow:0 30px 60px -20px rgba(92,23,38,.45);transform:rotate(2deg);max-width:340px;margin:0 auto}
+.hero-b .capa-m{display:none}
+.dor-b ul{margin:22px 0 0}
+.dor-b .fecho{font-size:20px}
+.dif{background:#fff}
+.dif p{font-size:18px;margin-bottom:14px}
+.receber ul.itens{list-style:none;max-width:460px;margin:22px auto 10px;text-align:left}
+.receber ul.itens li{padding:8px 0 8px 32px;position:relative;font-size:17px}
+.receber ul.itens li:before{content:"✓";position:absolute;left:4px;color:var(--verde);font-weight:700}
+.receber .pronto{font-family:"Lora",serif;font-style:italic;color:var(--vinho);font-size:20px;margin:10px 0 26px}
+.pags{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pags figure{margin:0}
+.pags img{border-radius:8px;border:1px solid #EADBD8;box-shadow:0 16px 34px -20px rgba(92,23,38,.5);background:#fff}
+.pags figcaption{font-size:14px;color:var(--suave);margin-top:10px}
+.oferta-b .preco{font-size:72px}
+.oferta-b .lead-of{color:var(--texto);font-size:17px;margin:10px auto 6px;max-width:440px}
+.oferta-b .por{font-size:15px;color:var(--suave);margin-top:14px}
+.oferta-b .btn{font-size:19px;padding:20px 36px}
+
 /* STICKY */
 .sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -8px 24px -12px rgba(0,0,0,.25);padding:10px 16px;display:none;align-items:center;justify-content:space-between;gap:12px;z-index:50;transform:translateY(110%);transition:transform .25s}
 .sticky.on{transform:none}
@@ -123,6 +153,16 @@ footer .aviso b{color:#fff}
   .paginas{gap:12px}
   .oferta .box{padding:32px 22px}
   .sticky{display:flex}
+  .hero-b .grid{grid-template-columns:1fr;gap:0;text-align:center}
+  .hero-b .foto{display:none}
+  .hero-b .capa-m{display:block;max-width:200px;margin:18px auto 20px}
+  .hero-b .sub{font-size:18px;margin:14px auto 0}
+  .hero-b .compl{margin-bottom:16px}
+  .hero-b .btn{font-size:15px;padding:16px 18px;width:100%;max-width:360px}
+  .oferta-b .btn{font-size:17px;padding:18px 22px;width:100%}
+  .pags{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+  .pags figure{scroll-snap-align:center}
+  .oferta-b .preco{font-size:60px}
 }
 </style>
 <script>
@@ -130,6 +170,8 @@ footer .aviso b{color:#fff}
 window.OFERTA = /[?&]oferta=b(&|$)/.test(location.search)
   ? {preco: '14,90', valor: 14.90, link: 'https://pay.cakto.com.br/t54novj'}
   : {preco: '9,90',  valor: 9.90,  link: 'https://pay.cakto.com.br/3b7622s_1473301'};
+// Versão B: marca a página para mostrar só o conteúdo da oferta B
+if (OFERTA.valor === 14.90) document.documentElement.classList.add('vb');
 </script>
 <!-- Meta Pixel Code -->
 <script>
@@ -152,8 +194,70 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
 </head>
 <body>
 
+<!-- ===== VERSÃO B (?oferta=b) ===== -->
+<header class="hero hero-b so-b">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Diário de oração · 21 dias</p>
+      <h1>21 dias de oração para colocar seu casamento <em>nas mãos de Deus.</em></h1>
+      <p class="sub">Mesmo quando o diálogo se torna difícil e o amor parece distante, a oração pode ser um caminho para encontrar força, paz e direção.</p>
+      <img class="capa capa-m" src="capa.jpg" alt="Capa do diário 21 Dias Orando Pelo Meu Casamento" width="640" height="909">
+      <p class="compl">Um diário com orações direcionadas e reflexões bíblicas. Apenas 10 minutos por dia.</p>
+      <p class="preco-linha"><b>R$ <span class="preco-txt">14,90</span></b><span class="pg">pagamento único via Pix · acesso imediato</span></p>
+      <a class="btn cta" href="https://pay.cakto.com.br/t54novj">QUERO COMEÇAR HOJE — R$ <span class="preco-txt">14,90</span></a>
+      <p class="mini">PDF para usar no celular ou imprimir</p>
+    </div>
+    <div class="foto"><img class="capa" src="capa.jpg" alt="Capa do diário 21 Dias Orando Pelo Meu Casamento" width="640" height="909"></div>
+  </div>
+</header>
+
+<section class="dor dor-b so-b">
+  <div class="wrap narrow">
+    <h2>Quando o casamento entra em uma fase difícil</h2>
+    <ul>
+      <li>Conversas que terminam em discussão.</li>
+      <li>Um silêncio que pesa dentro de casa.</li>
+      <li>A sensação de estar lutando sozinha.</li>
+    </ul>
+    <p class="fecho">A oração pode ser o primeiro passo para atravessar essa fase com mais paz.</p>
+  </div>
+</section>
+
+<section class="dif so-b">
+  <div class="wrap narrow center">
+    <h2>Não é sobre aprender a orar. <em>É sobre ter um direcionamento.</em></h2>
+    <p>Existem momentos em que é difícil encontrar as palavras certas.</p>
+    <p>Este diário foi criado para ajudar a construir uma rotina de oração pelo casamento, com um propósito diferente a cada dia e reflexões fundamentadas na Palavra de Deus.</p>
+    <div class="semanas">
+      <div class="semana"><b>Dias 1 a 7</b><span>Começando por mim</span></div>
+      <div class="semana"><b>Dias 8 a 14</b><span>Pelo meu marido</span></div>
+      <div class="semana"><b>Dias 15 a 21</b><span>Pelo nosso casamento</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="receber so-b">
+  <div class="wrap center">
+    <h2>Veja o que você vai receber</h2>
+    <p>Durante 21 dias, você terá um direcionamento diário para orar pelo seu casamento:</p>
+    <ul class="itens">
+      <li>Versículos bíblicos selecionados.</li>
+      <li>Reflexões para fortalecer sua fé.</li>
+      <li>Orações direcionadas para cada dia.</li>
+      <li>Espaço para escrever seus pedidos de oração.</li>
+    </ul>
+    <p class="pronto">Tudo pronto para começar, mesmo sem saber quais palavras usar.</p>
+    <div class="pags">
+      <figure><img src="pagina-dia1.jpg" alt="Página do Dia 1 do diário: versículo, reflexão, oração e espaço para escrever" width="560" height="795" loading="lazy"><figcaption>Um dia do diário: versículo, reflexão, oração e espaço para escrever</figcaption></figure>
+      <figure><img src="pagina-pedidos.jpg" alt="Página Meus pedidos pelo meu marido, com espaços para escrever" width="560" height="795" loading="lazy"><figcaption>Páginas para escrever seus pedidos de oração</figcaption></figure>
+      <figure><img src="pagina-jornada.jpg" alt="Página da primeira semana: Começando por mim, com os 7 temas" width="560" height="795" loading="lazy"><figcaption>Cada semana tem um foco, com um tema por dia</figcaption></figure>
+    </div>
+  </div>
+</section>
+<!-- ===== FIM VERSÃO B (topo) ===== -->
+
 <!-- HERO -->
-<header class="hero">
+<header class="hero so-a">
   <div class="wrap grid">
     <div>
       <p class="eyebrow">Diário de oração para esposas</p>
@@ -167,7 +271,7 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
 </header>
 
 <!-- DOR -->
-<section class="dor">
+<section class="dor so-a">
   <div class="wrap narrow">
     <p class="eyebrow">Ninguém vê, mas pesa</p>
     <h2>Tem dores de casamento que a gente não conta pra ninguém.</h2>
@@ -182,7 +286,7 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
 </section>
 
 <!-- VIRADA -->
-<section class="virada">
+<section class="virada so-a">
   <div class="wrap narrow center">
     <h2>Você não precisa ter as palavras certas. <em>Só precisa começar.</em></h2>
     <p>São 21 dias, 10 minutos por dia: um versículo, uma reflexão curta e uma oração pronta para quando as palavras faltarem. Você para de carregar o casamento sozinha e entrega cada parte dele a Deus.</p>
@@ -211,7 +315,7 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
 <!-- OFERTA -->
 <section class="oferta" id="oferta">
   <div class="wrap">
-    <div class="box">
+    <div class="box so-a">
       <p class="eyebrow">Comece hoje à noite</p>
       <h2 style="margin-bottom:6px">21 Dias Orando Pelo Meu Casamento</h2>
       <p class="preco"><small>R$</small><span class="preco-txt">9,90</span></p>
@@ -223,6 +327,19 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
         <li>Acesso imediato no seu e-mail</li>
       </ul>
       <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero o meu diário<small>R$ <span class="preco-txt">9,90</span> · acesso imediato</small></a>
+    </div>
+    <div class="box oferta-b so-b">
+      <h2 style="margin-bottom:6px">Comece hoje sua jornada de oração pelo casamento.</h2>
+      <p class="lead-of">Receba o diário completo com 21 dias de orações direcionadas, reflexões bíblicas e espaço para seus pedidos.</p>
+      <p class="por">Por apenas:</p>
+      <p class="preco"><small>R$</small><span class="preco-txt">14,90</span></p>
+      <p style="color:var(--suave);font-size:15px">Pagamento único. Sem mensalidades.</p>
+      <ul>
+        <li>Acesso imediato.</li>
+        <li>Use no celular ou imprima.</li>
+        <li>7 dias de garantia.</li>
+      </ul>
+      <a class="btn cta" href="https://pay.cakto.com.br/t54novj">QUERO MEU DIÁRIO AGORA</a>
     </div>
     <div class="garantia">
       <div class="selo">7 dias de garantia</div>
@@ -267,7 +384,7 @@ src="https://www.facebook.com/tr?id=970006469376728&ev=PageView&noscript=1"
       try { fbq('track', 'InitiateCheckout', {value: OFERTA.valor, currency: 'BRL', content_name: '21 Dias Orando Pelo Meu Casamento'}); } catch(e) {}
     });
   });
-  var s = document.getElementById('sticky'), hero = document.querySelector('.hero'), of = document.getElementById('oferta');
+  var s = document.getElementById('sticky'), hero = document.querySelector(document.documentElement.classList.contains('vb') ? '.hero-b' : '.hero.so-a'), of = document.getElementById('oferta');
   function upd(){
     var past = hero.getBoundingClientRect().bottom < 0;
     var r = of.getBoundingClientRect(), inOffer = r.top < innerHeight && r.bottom > 0;
