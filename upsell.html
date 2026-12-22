@@ -31,7 +31,9 @@ li:before{content:"♡";position:absolute;left:0;top:0;color:var(--vinho);font-s
 .preco small{display:block;color:var(--suave);font-size:14px}
 .preco strong{font-family:"Lora",serif;font-size:52px;color:var(--vinho-esc);line-height:1.1}
 .botoes{margin:6px 0 10px}
-cakto-upsell-accept::part(button){background-color:#7A2232;color:#fff;width:100%;border-radius:14px;font-weight:700;font-size:17px;padding:18px 14px}
+@keyframes pulsar{0%,100%{transform:scale(1);box-shadow:0 10px 24px -10px rgba(122,34,50,.7),0 0 0 0 rgba(122,34,50,.45)}50%{transform:scale(1.04);box-shadow:0 10px 24px -10px rgba(122,34,50,.7),0 0 0 12px rgba(122,34,50,0)}}
+cakto-upsell-accept::part(button){background-color:#7A2232;color:#fff;width:100%;border-radius:14px;font-weight:700;font-size:17px;padding:18px 14px;animation:pulsar 2.2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){cakto-upsell-accept::part(button){animation:none}}
 cakto-upsell-reject::part(button){background:transparent;color:#7B6467}
 .nota{font-size:14px;color:var(--suave);text-align:center;margin:10px 0 0}
 .garantia{display:flex;gap:14px;align-items:center;background:var(--rosa);border-radius:14px;padding:16px 18px;margin:18px 0 40px;font-size:15px}
