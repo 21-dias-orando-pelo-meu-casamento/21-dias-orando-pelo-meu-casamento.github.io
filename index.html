@@ -108,6 +108,13 @@ footer .aviso b{color:#fff}
 
 /* VERSÃO B (só com ?oferta=b) */
 .so-b{display:none}
+.anc{display:none}
+.pb .anc{display:block}
+.pb span.anc{display:inline}
+.anc s{opacity:.75}
+.anc-tag{display:inline-block;background:var(--vinho);color:#fff;font-size:12px;letter-spacing:1.5px;font-weight:700;padding:5px 12px;border-radius:999px;margin-bottom:10px}
+.anc-de{font-size:20px;color:var(--suave);margin:4px 0 -2px}
+.anc-hero{font-size:15px;color:var(--suave);margin:0 0 10px}
 .bonus{background:var(--rosa);padding:56px 0}
 .bonus h2{margin-bottom:8px}
 .bonus .sub{color:var(--suave);max-width:520px;margin:0 auto 28px}
@@ -184,8 +191,8 @@ footer .aviso b{color:#fff}
 window.OFERTA = /[?&]oferta=b(&|$)/.test(location.search)
   ? {preco: '14,90', valor: 14.90, link: 'https://pay.cakto.com.br/t54novj'}
   : {preco: '9,90',  valor: 9.90,  link: 'https://pay.cakto.com.br/3b7622s_1473301'};
-// Versão B: marca a página para mostrar só o conteúdo da oferta B
-if (OFERTA.valor === 14.90) document.documentElement.classList.add('vb');
+// Versão B: mesma página da versão A (bônus e tudo), só com preço e link de R$ 14,90 + âncora de R$ 39,90
+if (OFERTA.valor === 14.90) document.documentElement.classList.add('pb');
 </script>
 <!-- Meta Pixel Code -->
 <script>
@@ -285,6 +292,7 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
       <p class="eyebrow">Diário de oração para esposas</p>
       <h1>Dá pra se sentir sozinha <em>dormindo do lado de alguém.</em></h1>
       <p class="lead">Quando o casamento esfria, a gente cansa de cobrar, de explicar, de esperar. O <b>21 Dias Orando Pelo Meu Casamento</b> é um lugar para levar tudo isso a Deus, em 10 minutos por dia.</p>
+      <p class="anc anc-hero"><b style="color:var(--vinho)">Promoção de fim de ano:</b> de <s>R$&nbsp;39,90</s> por <b>R$&nbsp;14,90</b></p>
       <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero começar hoje<small>R$ <span class="preco-txt">9,90</span> · acesso imediato</small></a>
       <p class="mini">Pagamento via Pix · <b>+ 2 bônus grátis</b> · PDF para imprimir ou usar no celular</p>
     </div>
@@ -365,6 +373,8 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
     <div class="box so-a">
       <p class="eyebrow">Comece hoje à noite</p>
       <h2 style="margin-bottom:6px">21 Dias Orando Pelo Meu Casamento <em>+ 2 bônus</em></h2>
+      <p class="anc"><span class="anc-tag">PROMOÇÃO DE FIM DE ANO</span></p>
+      <p class="anc anc-de">de <s>R$ 39,90</s> por</p>
       <p class="preco"><small>R$</small><span class="preco-txt">9,90</span></p>
       <p style="color:var(--suave);font-size:15px">pagamento único via Pix · por tudo isso</p>
       <ul>
@@ -416,7 +426,7 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
 </footer>
 
 <div class="sticky" id="sticky">
-  <span><b>R$ <span class="preco-txt">9,90</span></b><br>+ 2 bônus grátis</span>
+  <span><span class="anc"><s>R$ 39,90</s> </span><b>R$ <span class="preco-txt">9,90</span></b><br>+ 2 bônus grátis</span>
   <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero começar</a>
 </div>
 
