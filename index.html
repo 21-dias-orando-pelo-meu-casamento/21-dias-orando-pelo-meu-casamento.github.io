@@ -108,6 +108,25 @@ footer .aviso b{color:#fff}
 
 /* VERSÃO B (só com ?oferta=b) */
 .so-b{display:none}
+.vb details.so-b{display:block}
+.dentro,.pq{padding:56px 0}
+.pq{background:#fff}
+.lista-b{list-style:none;max-width:480px;margin:22px auto 0;text-align:left}
+.lista-b li{position:relative;padding:7px 0 7px 30px}
+.lista-b li:before{content:'✓';position:absolute;left:0;color:var(--verde);font-weight:700}
+.pag-b{display:block;width:260px;max-width:70%;margin:26px auto 0;border-radius:8px;box-shadow:0 20px 40px -22px rgba(0,0,0,.45)}
+.precob{margin:4px 0 14px}
+.precob .pill{display:inline-block;background:var(--vinho);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:1.4px;text-transform:uppercase;padding:5px 12px;border-radius:999px;margin-bottom:6px}
+.precob .linha{display:block;font-size:19px;color:var(--suave)}
+.precob .linha b{color:var(--vinho-esc);font-size:24px}
+.sob{font-size:14px;color:var(--suave);margin-top:10px}
+.selos{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;font-size:13.5px;color:var(--suave);margin-top:12px}
+.de-b{font-size:20px;color:var(--suave);margin:10px 0 -4px}
+.pixb{background:#fff;border:1px dashed var(--vinho);border-radius:16px;padding:20px 22px;max-width:560px;margin:18px auto 0;font-size:15px}
+.pixb h3{font-size:19px;margin-bottom:8px;color:var(--vinho-esc)}
+.pixb ol{margin:0 0 10px 20px}
+.pixb li{margin:4px 0;padding:0!important}
+.pixb li:before{content:none!important}
 .anc{display:none}
 .pb .anc{display:block}
 .pb span.anc{display:inline}
@@ -192,7 +211,7 @@ window.OFERTA = /[?&]oferta=b(&|$)/.test(location.search)
   ? {preco: '14,90', valor: 14.90, link: 'https://pay.cakto.com.br/jpno5tc'}
   : {preco: '9,90',  valor: 9.90,  link: 'https://pay.cakto.com.br/3b7622s_1473301'};
 // Versão B: mesma página da versão A (bônus e tudo), só com preço e link de R$ 14,90 + âncora de R$ 39,90
-if (OFERTA.valor === 14.90) document.documentElement.classList.add('pb');
+if (OFERTA.valor === 14.90) document.documentElement.classList.add('pb','vb');
 </script>
 <!-- Meta Pixel Code -->
 <script>
@@ -227,65 +246,17 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
 <header class="hero hero-b so-b">
   <div class="wrap grid">
     <div>
-      <p class="eyebrow">Diário de oração · 21 dias</p>
-      <h1>21 dias de oração para colocar seu casamento <em>nas mãos de Deus.</em></h1>
-      <p class="sub">Mesmo quando o diálogo se torna difícil e o amor parece distante, a oração pode ser um caminho para encontrar força, paz e direção.</p>
+      <p class="eyebrow">Diário de oração para esposas</p>
+      <h1>Dá pra se sentir sozinha <em>dormindo do lado de alguém.</em></h1>
+      <p class="lead">Quando o casamento esfria, a gente cansa de cobrar, de explicar, de esperar. O <b>21 Dias Orando Pelo Meu Casamento</b> é um lugar para levar tudo isso a Deus, em 10 minutos por dia.</p>
       <a class="capa-link" href="#oferta" aria-label="Ver a oferta"><img class="capa capa-m" src="capa.jpg" alt="Capa do diário 21 Dias Orando Pelo Meu Casamento" width="640" height="909"></a>
-      <p class="compl">Um diário com orações direcionadas e reflexões bíblicas. Apenas 10 minutos por dia.</p>
-      <p class="preco-linha"><b>R$ <span class="preco-txt">14,90</span></b><span class="pg">pagamento único via Pix · acesso imediato</span></p>
-      <a class="btn cta" href="https://pay.cakto.com.br/jpno5tc">QUERO COMEÇAR HOJE — R$ <span class="preco-txt">14,90</span></a>
-      <p class="mini">PDF para usar no celular ou imprimir</p>
+      <a class="btn" href="#oferta">Quero começar hoje</a>
+      <p class="sob">R$ 14,90 · + 2 bônus grátis</p>
     </div>
     <div class="foto"><a class="capa-link" href="#oferta" aria-label="Ver a oferta"><img class="capa" src="capa.jpg" alt="Capa do diário 21 Dias Orando Pelo Meu Casamento" width="640" height="909"></a></div>
   </div>
 </header>
 
-<section class="dor dor-b so-b">
-  <div class="wrap narrow">
-    <h2>Quando o casamento entra em uma fase difícil</h2>
-    <ul>
-      <li>Conversas que terminam em discussão.</li>
-      <li>Um silêncio que pesa dentro de casa.</li>
-      <li>A sensação de estar lutando sozinha.</li>
-    </ul>
-    <p class="fecho">A oração pode ser o primeiro passo para atravessar essa fase com mais paz.</p>
-  </div>
-</section>
-
-<section class="dif so-b">
-  <div class="wrap narrow center">
-    <h2>Não é sobre aprender a orar. <em>É sobre ter um direcionamento.</em></h2>
-    <p>Existem momentos em que é difícil encontrar as palavras certas.</p>
-    <p>Este diário foi criado para ajudar a construir uma rotina de oração pelo casamento, com um propósito diferente a cada dia e reflexões fundamentadas na Palavra de Deus.</p>
-    <div class="semanas">
-      <div class="semana"><b>Dias 1 a 7</b><span>Começando por mim</span></div>
-      <div class="semana"><b>Dias 8 a 14</b><span>Pelo meu marido</span></div>
-      <div class="semana"><b>Dias 15 a 21</b><span>Pelo nosso casamento</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="receber so-b">
-  <div class="wrap center">
-    <h2>Veja o que você vai receber</h2>
-    <p>Durante 21 dias, você terá um direcionamento diário para orar pelo seu casamento:</p>
-    <ul class="itens">
-      <li>Versículos bíblicos selecionados.</li>
-      <li>Reflexões para fortalecer sua fé.</li>
-      <li>Orações direcionadas para cada dia.</li>
-      <li>Espaço para escrever seus pedidos de oração.</li>
-    </ul>
-    <p class="pronto">Tudo pronto para começar, mesmo sem saber quais palavras usar.</p>
-    <div class="pags">
-      <figure><img src="pagina-dia1.jpg" alt="Página do Dia 1 do diário: versículo, reflexão, oração e espaço para escrever" width="560" height="795" loading="lazy"><figcaption>Um dia do diário: versículo, reflexão, oração e espaço para escrever</figcaption></figure>
-      <figure><img src="pagina-pedidos.jpg" alt="Página Meus pedidos pelo meu marido, com espaços para escrever" width="560" height="795" loading="lazy"><figcaption>Páginas para escrever seus pedidos de oração</figcaption></figure>
-      <figure><img src="pagina-jornada.jpg" alt="Página da primeira semana: Começando por mim, com os 7 temas" width="560" height="795" loading="lazy"><figcaption>Cada semana tem um foco, com um tema por dia</figcaption></figure>
-    </div>
-  </div>
-</section>
-<!-- ===== FIM VERSÃO B (topo) ===== -->
-
-<!-- HERO -->
 <header class="hero so-a">
   <div class="wrap grid">
     <div>
@@ -328,8 +299,28 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
   </div>
 </section>
 
-<!-- BONUS (versão A) -->
-<section class="bonus so-a">
+<!-- B: O QUE VEM DENTRO -->
+<section class="dentro so-b">
+  <div class="wrap narrow center">
+    <p class="eyebrow">O que vem dentro</p>
+    <h2>21 dias, 10 minutos por dia. <em>Tudo pronto para você só abrir e orar.</em></h2>
+    <div class="semanas">
+      <div class="semana"><b>Dias 1 a 7</b><span>Começando por mim</span></div>
+      <div class="semana"><b>Dias 8 a 14</b><span>Pelo meu marido</span></div>
+      <div class="semana"><b>Dias 15 a 21</b><span>Pelo nosso casamento</span></div>
+    </div>
+    <ul class="lista-b">
+      <li>Um <b>versículo</b> e uma <b>reflexão curta</b> para cada dia</li>
+      <li>Uma <b>oração pronta</b> para quando as palavras faltarem</li>
+      <li>Páginas para <b>escrever os seus pedidos</b> e o que Deus fez a cada semana</li>
+      <li>PDF de 34 páginas para <b>usar no celular ou imprimir</b></li>
+    </ul>
+    <img class="pag-b" src="pagina-dia1.jpg" alt="Página do dia 1 do diário" loading="lazy">
+  </div>
+</section>
+
+<!-- BONUS -->
+<section class="bonus">
   <div class="wrap center">
     <p class="eyebrow">Presente para você</p>
     <h2>Comprando hoje, você leva <em>2 bônus grátis.</em></h2>
@@ -350,6 +341,23 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
         <p class="val">Vendido separadamente por <s>R$ 6,90</s><br><b>Hoje: grátis</b></p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- B: PARA QUEM É -->
+<section class="pq so-b">
+  <div class="wrap narrow">
+    <p class="eyebrow center">Para quem é</p>
+    <h2 class="center">Este diário é para você se…</h2>
+    <ul class="lista-b">
+      <li>Sente o seu marido distante e não sabe mais o que fazer.</li>
+      <li>Está cansada de lutar sozinha pelo casamento.</li>
+      <li>Quer orar, mas as palavras não vêm.</li>
+      <li>Quer proteger um casamento que está bem, antes que esfrie.</li>
+      <li>Tem só 10 minutos por dia, entre a casa, o trabalho e os filhos.</li>
+    </ul>
+    <p class="center" style="margin-top:22px"><a class="btn cta" href="https://pay.cakto.com.br/jpno5tc">Quero o diário + 2 bônus</a></p>
+    <p class="sob center">R$ 14,90 · + 2 bônus grátis · acesso imediato</p>
   </div>
 </section>
 
@@ -388,17 +396,30 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
       <a class="btn cta" href="https://pay.cakto.com.br/3b7622s_1473301">Quero o diário + bônus<small>R$ <span class="preco-txt">9,90</span> · acesso imediato</small></a>
     </div>
     <div class="box oferta-b so-b">
-      <h2 style="margin-bottom:6px">Comece hoje sua jornada de oração pelo casamento.</h2>
-      <p class="lead-of">Receba o diário completo com 21 dias de orações direcionadas, reflexões bíblicas e espaço para seus pedidos.</p>
-      <p class="por">Por apenas:</p>
+      <p><span class="anc-tag">PROMOÇÃO DE FIM DE ANO</span></p>
+      <h2 style="margin-bottom:6px">21 Dias Orando Pelo Meu Casamento <em>+ 2 bônus</em></h2>
+      <p class="de-b">de <s>R$ 39,90</s> por apenas</p>
       <p class="preco"><small>R$</small><span class="preco-txt">14,90</span></p>
-      <p style="color:var(--suave);font-size:15px">Pagamento único. Sem mensalidades.</p>
+      <p style="color:var(--suave);font-size:15px">pagamento único via Pix · válido até 31/12</p>
       <ul>
-        <li>Acesso imediato.</li>
-        <li>Use no celular ou imprima.</li>
-        <li>7 dias de garantia.</li>
+        <li>Diário completo com 21 dias de oração</li>
+        <li>Versículo, reflexão e oração pronta para cada dia</li>
+        <li>Páginas para escrever os seus pedidos</li>
+        <li><b>Bônus 1:</b> Jejum de 3 Dias Pelo Meu Casamento</li>
+        <li><b>Bônus 2:</b> 7 Dias de Reconexão do Casal</li>
+        <li>Acesso imediato no seu e-mail</li>
       </ul>
-      <a class="btn cta" href="https://pay.cakto.com.br/jpno5tc">QUERO MEU DIÁRIO AGORA</a>
+      <a class="btn cta" href="https://pay.cakto.com.br/jpno5tc">Quero o diário + bônus</a>
+      <p class="sob">R$ 14,90 · + 2 bônus grátis · acesso imediato</p>
+    </div>
+    <div class="pixb so-b">
+      <h3>Pix e compra segura</h3>
+      <ol>
+        <li>Toque no botão e preencha nome e e-mail.</li>
+        <li>Pague o Pix pelo app do seu banco, copiando o código ou lendo o QR Code.</li>
+        <li>Em poucos minutos, o acesso chega no seu e-mail.</li>
+      </ol>
+      <p>🔒 Pagamento processado pela Cakto, plataforma segura de produtos digitais. Seus dados ficam protegidos.</p>
     </div>
     <div class="garantia">
       <div class="selo">7 dias de garantia</div>
@@ -414,6 +435,8 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
     <details><summary>Como eu recebo o diário?</summary><p>Assim que o Pix é confirmado, você recebe no seu e-mail o acesso para abrir e baixar o PDF.</p></details>
     <details><summary>Serve se o meu casamento estiver bem?</summary><p>Serve sim. O diário é para orar pelo casamento em qualquer fase: para proteger o que está bom e restaurar o que está ferido.</p></details>
     <details><summary>Como eu recebo os bônus?</summary><p>Os 2 bônus chegam junto com o diário, na mesma área de membros, sem custo extra.</p></details>
+    <details class="so-b"><summary>O pagamento é seguro?</summary><p>Sim. O pagamento é feito por Pix dentro da Cakto, uma plataforma segura de produtos digitais.</p></details>
+    <details class="so-b"><summary>Quanto tempo demora para chegar?</summary><p>Normalmente poucos minutos depois que o Pix é confirmado. Confira também a caixa de spam.</p></details>
     <details><summary>Preciso imprimir?</summary><p>Não. Você pode imprimir ou usar direto no celular.</p></details>
     </div>
 </section>
