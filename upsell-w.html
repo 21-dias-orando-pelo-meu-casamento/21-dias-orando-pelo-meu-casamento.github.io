@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pagamento aprovado | Oferta especial</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,600;1,400;1,600&family=Fira+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--vinho:#7A1F33;--vinho2:#5C1726;--rose:#F6E7E3;--creme:#FCF8F3;--champ:#B88A55;--texto:#3D2830;--suave:#7E6870;--verde:#1F8A55}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Fira Sans",system-ui,sans-serif;font-weight:300;color:var(--texto);background:var(--creme);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+b,strong{font-weight:600}
+h1,h2{font-family:"Crimson Text",Georgia,serif;font-style:italic;font-weight:600;line-height:1.12;color:var(--vinho2)}
+.wrap{max-width:600px;margin:0 auto;padding:0 20px}
+.ok{background:var(--verde);color:#fff;text-align:center;padding:12px 16px;font-size:14.5px;line-height:1.4}
+.ok b{display:block;font-size:16px}
+.topo{background:linear-gradient(180deg,var(--rose),var(--creme));text-align:center;padding:24px 0 22px}
+.tag{display:inline-block;background:var(--vinho);color:#fff;font-weight:600;font-size:11.5px;letter-spacing:1.6px;text-transform:uppercase;padding:6px 13px;border-radius:999px;margin-bottom:14px}
+h1{font-size:30px;margin-bottom:12px}
+h1 em{font-weight:400;color:var(--vinho)}
+.lead{font-size:16.5px;max-width:520px;margin:0 auto 16px}
+.preco{margin:6px 0 12px}
+.preco .de{font-size:15px;color:var(--suave)}
+.preco strong{display:block;font-family:"Crimson Text",serif;font-style:italic;font-size:52px;color:var(--vinho2);line-height:1}
+.preco .pg{font-size:13.5px;color:var(--suave)}
+.botoes{margin:4px 0 8px}
+@keyframes pulsar{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+cakto-upsell-accept::part(button){background-color:#1F8A55;color:#fff;width:100%;border-radius:999px;font-weight:600;font-size:17px;padding:17px 14px;animation:pulsar 2.2s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){cakto-upsell-accept::part(button){animation:none}}
+cakto-upsell-reject::part(button){background:transparent;color:#7E6870}
+.pix{background:#fff;border:1px dashed var(--champ);border-radius:12px;padding:10px 14px;font-size:14px;color:var(--texto);margin:8px auto 0;max-width:480px}
+.sec{padding:26px 0 6px}
+.sec h2{font-size:27px;text-align:center;margin-bottom:14px}
+.ponte{background:#fff;border-radius:18px;padding:22px 20px;box-shadow:0 20px 44px -34px rgba(92,23,38,.55)}
+.ponte p+p{margin-top:10px}
+.cards{display:grid;gap:12px;margin-top:6px}
+.card{background:#fff;border-radius:14px;padding:14px 16px;border-left:4px solid var(--vinho)}
+.card b{color:var(--vinho2)}
+.prova{display:flex;gap:14px;align-items:center;margin-top:14px}
+.prova img{width:42%;border-radius:8px;box-shadow:0 16px 30px -18px rgba(0,0,0,.5)}
+.prova p{font-size:15px;color:var(--suave)}
+.bonus{background:var(--rose);border-radius:16px;padding:16px 18px;margin-top:14px;font-size:15.5px}
+.bonus span{display:block;font-weight:600;font-size:12px;letter-spacing:1.6px;color:var(--vinho);margin-bottom:4px}
+.depo{display:grid;gap:10px;margin-top:6px}
+.depo img{width:100%;border-radius:12px;box-shadow:0 12px 24px -18px rgba(0,0,0,.45)}
+.final{background:#fff;border-radius:20px;padding:24px 20px;margin:26px 0 14px;text-align:center;border-top:4px solid var(--vinho);box-shadow:0 24px 50px -36px rgba(92,23,38,.6)}
+.passos{text-align:left;font-size:15px;margin:12px auto 4px;max-width:420px;counter-reset:p;list-style:none}
+.passos li{counter-increment:p;position:relative;padding-left:30px;margin:7px 0}
+.passos li:before{content:counter(p);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--vinho);color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;justify-content:center}
+.nota{font-size:13.5px;color:var(--suave);text-align:center;margin:10px 0 0}
+.garantia{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:14px 16px;margin:12px 0 34px;font-size:14.5px;color:var(--suave)}
+.selo{flex:0 0 54px;height:54px;border-radius:50%;border:1.5px solid var(--champ);display:flex;align-items:center;justify-content:center;font-family:"Crimson Text",serif;font-style:italic;color:#A4805A;font-size:12.5px;text-align:center;line-height:1.05}
+footer{background:var(--vinho2);color:#E8CFCF;font-size:13px;padding:20px 0;text-align:center}
+@media(min-width:700px){h1{font-size:38px}.depo{grid-template-columns:1fr 1fr}}
+</style>
+<script type="text/javascript">
+(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zv426q6f24");
+clarity("set","pagina","upsell-wiapy");
+</script>
+<script src="https://wiapy.com/sell/1.0.0/sell.min.js"></script>
+</head>
+<body>
+
+<div class="ok"><b>✓ Seu pagamento foi aprovado!</b>Seu diário e os 2 bônus já estão garantidos no seu e-mail.</div>
+
+<section class="topo" id="topo-oferta">
+  <div class="wrap">
+    <span class="tag">Só para quem acabou de comprar</span>
+    <h1>A sogra, a família, as amigas, o celular… <em>tem gente demais dentro do seu casamento?</em></h1>
+    <p class="lead">Nos 21 dias você vai orar pelo seu casamento. Este guia mostra o que fazer quando outras pessoas se metem na relação: o que conversar com ele, como pôr limite com amor e o que dizer a quem está entrando demais.</p>
+    <img src="blindando-capa.jpg" alt="Capa do guia Blindando o Meu Casamento" width="560" height="840" style="display:block;width:170px;height:auto;margin:4px auto 14px;border-radius:6px;box-shadow:0 22px 40px -22px rgba(92,23,38,.6)">
+    <div class="preco"><span class="de">adicione agora por apenas</span><strong>R$ 7,90</strong><span class="pg">menos que o próprio diário · pagamento único</span></div>
+    <div class="botoes">
+      <div id="wiapy_upsell"></div>
+<script>
+initWiapyUpsell({
+    linkUrl: "https://pay.wiapy.com/checkout/6b2d21e86ef9ea1dfecbdee7",
+    linkText: "SIM, QUERO PROTEGER MEU CASAMENTO",
+    styles: { backgroundColor: "#1F8A55", hoverBackgroundColor: "#18744A", fontSize: "17px", borderRadius: "999px" },
+    refusalLinkUrl: "https://21-dias-orando-pelo-meu-casamento.github.io/obrigado.html",
+    refusalLinkText: "Não, obrigada",
+    refusalLinkColor: "#7E6870"
+});
+</script>
+    </div>
+    <p class="pix">É só mais um Pix de <b>R$ 7,90</b>. O acesso chega no mesmo e-mail, junto com o seu diário.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <section class="sec">
+    <h2>Quando os de fora entram, o casal se divide</h2>
+    <div class="ponte">
+      <p>Um palpite da sogra, uma conversa que foi parar no grupo da família, uma amiga que só fala mal dele, uma mensagem que ele esconde. Aos poucos, vocês deixam de ser um time e passam a se ver em lados opostos.</p>
+      <p>O <b>Blindando o Meu Casamento</b> ajuda vocês dois a ficarem do mesmo lado de novo, com base na Palavra e sem transformar ninguém em inimigo.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>O que você recebe</h2>
+    <div class="cards">
+      <div class="card"><b>10 situações reais:</b> a sogra que manda na casa, a sua família que se mete, dinheiro para parentes, amigas, a ex, redes sociais, colega de trabalho, os amigos dele, conselho de todo mundo e a suspeita de outra.</div>
+      <div class="card"><b>Para cada uma:</b> o que está acontecendo, o que conversar com ele sem acusar, o limite certo e a frase pronta para dizer à pessoa.</div>
+      <div class="card"><b>Os combinados do casal:</b> um acordo pronto para vocês lerem juntos, e <b>7 orações de proteção</b> pelo casamento.</div>
+    </div>
+    <div class="prova">
+      <img src="blindando-pagina.jpg" alt="Página de dentro do guia: a sogra que manda na casa" width="641" height="910" loading="lazy">
+      <p>Uma página de dentro do guia. São 26 páginas, para ler no celular ou imprimir.</p>
+    </div>
+  </section>
+
+  <div class="final">
+    <h2 style="font-size:25px">Adicione agora por <span style="color:var(--vinho)">R$ 7,90</span></h2>
+    <ol class="passos">
+      <li>Toque no botão verde abaixo.</li>
+      <li>Pague o Pix de R$ 7,90, do mesmo jeito que você acabou de fazer.</li>
+      <li>O guia chega no mesmo e-mail do seu diário.</li>
+    </ol>
+    <div class="botoes">
+      <a href="#topo-oferta" style="display:block;background:#1F8A55;color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:17px 14px;border-radius:999px">SIM, QUERO PROTEGER MEU CASAMENTO</a>
+    </div>
+    <p class="nota">Este preço só aparece nesta página, logo depois da compra.</p>
+  </div>
+
+  <div class="garantia"><div class="selo">7 dias de garantia</div><p>Se não for para você, é só pedir o reembolso em até 7 dias. Seu diário continua com você.</p></div>
+</main>
+
+<footer><div class="wrap">Proteger o casamento não é controlar ninguém. Em caso de violência doméstica, ligue 180. Emergência: 190.</div></footer>
+
+
+</body>
+</html>
