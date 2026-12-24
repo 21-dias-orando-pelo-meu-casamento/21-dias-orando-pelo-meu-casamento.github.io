@@ -54,6 +54,29 @@ cakto-upsell-reject::part(button){background:transparent;color:#7E6870}
 .garantia{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:14px 16px;margin:12px 0 34px;font-size:14.5px;color:var(--suave)}
 .selo{flex:0 0 54px;height:54px;border-radius:50%;border:1.5px solid var(--champ);display:flex;align-items:center;justify-content:center;font-family:"Crimson Text",serif;font-style:italic;color:#A4805A;font-size:12.5px;text-align:center;line-height:1.05}
 footer{background:var(--vinho2);color:#E8CFCF;font-size:13px;padding:20px 0;text-align:center}
+.cta{display:block;background:var(--verde);color:#fff;text-decoration:none;font-weight:700;font-size:17px;letter-spacing:.3px;padding:17px 18px;border-radius:999px;text-align:center;margin:14px auto 10px;max-width:440px;box-shadow:0 14px 26px -14px rgba(31,138,85,.9);animation:pulsar 2.2s ease-in-out infinite}
+.cta small{display:block;font-weight:400;font-size:12.5px;opacity:.9;letter-spacing:0}
+@media(prefers-reduced-motion:reduce){.cta{animation:none}}
+.nao{display:block;color:var(--suave);text-align:center;font-size:14px;text-decoration:underline}
+.combo{display:flex;align-items:center;justify-content:center;gap:10px;margin:4px auto 14px}
+.combo figure{text-align:center;font-size:11.5px;color:var(--suave);line-height:1.25}
+.combo img{display:block;width:118px;height:auto;border-radius:6px;box-shadow:0 18px 34px -20px rgba(92,23,38,.7);margin:0 auto 6px}
+.combo .mais{font-family:"Crimson Text",serif;font-size:38px;color:var(--vinho);font-weight:600}
+.combo .tem{display:inline-block;background:var(--verde);color:#fff;border-radius:999px;padding:1px 8px;font-size:10.5px;font-weight:600;margin-bottom:4px}
+.check{list-style:none;display:grid;gap:8px;margin-top:6px}
+.check li{background:#fff;border-radius:12px;padding:11px 14px 11px 42px;position:relative;font-size:15.5px;line-height:1.4}
+.check li:before{content:"✓";position:absolute;left:14px;top:10px;width:19px;height:19px;border-radius:50%;background:var(--rose);color:var(--vinho);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center}
+.sit{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.sit span{background:#fff;border-radius:10px;padding:9px 11px;font-size:14px;line-height:1.3;border-left:3px solid var(--vinho)}
+.faq{display:grid;gap:10px;margin-top:6px}
+.faq div{background:#fff;border-radius:12px;padding:13px 15px;font-size:15px}
+.faq b{display:block;color:var(--vinho2);margin-bottom:2px}
+.fixo{position:fixed;left:0;right:0;bottom:0;background:#fff;box-shadow:0 -10px 24px -12px rgba(0,0,0,.25);padding:9px 14px;display:flex;align-items:center;gap:12px;z-index:9;transform:translateY(110%);transition:transform .3s}
+.fixo.on{transform:none}
+.fixo p{font-size:13px;line-height:1.2;color:var(--suave);flex:0 0 auto}
+.fixo p b{display:block;font-size:18px;color:var(--vinho2)}
+.fixo a{flex:1;background:var(--verde);color:#fff;text-decoration:none;font-weight:700;font-size:15px;text-align:center;padding:13px 10px;border-radius:999px}
+body{padding-bottom:72px}
 @media(min-width:700px){h1{font-size:38px}.depo{grid-template-columns:1fr 1fr}}
 </style>
 <script type="text/javascript">
@@ -70,13 +93,17 @@ clarity("set","pagina","upsell-wiapy");
     <span class="tag">Só para quem acabou de comprar</span>
     <h1>A sogra, a família, as amigas, o celular… <em>tem gente demais dentro do seu casamento?</em></h1>
     <p class="lead">Nos 21 dias você vai orar pelo seu casamento. Este guia mostra o que fazer quando outras pessoas se metem na relação: o que conversar com ele, como pôr limite com amor e o que dizer a quem está entrando demais.</p>
-    <img src="blindando-capa.jpg" alt="Capa do guia Blindando o Meu Casamento" width="560" height="840" style="display:block;width:170px;height:auto;margin:4px auto 14px;border-radius:6px;box-shadow:0 22px 40px -22px rgba(92,23,38,.6)">
+    <div class="combo">
+      <figure><span class="tem">✓ JÁ É SEU</span><img src="capa.jpg" alt="Capa do diário 21 Dias Orando Pelo Meu Casamento" width="560" height="795">21 Dias Orando</figure>
+      <span class="mais">+</span>
+      <figure><span class="tem" style="background:var(--vinho)">ADICIONE</span><img src="blindando-capa.jpg" alt="Capa do guia Blindando o Meu Casamento" width="560" height="840">Blindando o Meu Casamento</figure>
+    </div>
     <div class="preco"><span class="de">adicione agora por apenas</span><strong>R$ 7,90</strong><span class="pg">menos que o próprio diário · pagamento único</span></div>
     <div class="botoes">
-      <a href="https://pay.wiapy.com/7p6yz5bJw1z" style="display:block;background:#1F8A55;color:#fff;text-decoration:none;font-weight:700;font-size:17px;padding:16px 18px;border-radius:999px;text-align:center;margin:14px auto 10px;max-width:420px">SIM, QUERO PROTEGER MEU CASAMENTO</a>
-<a href="https://21-dias-orando-pelo-meu-casamento.github.io/obrigado.html" style="display:block;color:#7E6870;text-align:center;font-size:14px">Não, obrigada</a>
+      <a class="cta" href="https://pay.wiapy.com/7p6yz5bJw1z">SIM, QUERO PROTEGER MEU CASAMENTO<small>adicionar por R$ 7,90 no Pix</small></a>
+      <a class="nao" href="https://21-dias-orando-pelo-meu-casamento.github.io/obrigado.html">Não, obrigada. Quero ficar só com o diário.</a>
     </div>
-    <p class="pix">É só mais um Pix de <b>R$ 7,90</b>. O acesso chega no mesmo e-mail, junto com o seu diário.</p>
+    <p class="pix">É só mais um Pix de <b>R$ 7,90</b>. O guia chega no seu e-mail, como o seu diário.</p>
   </div>
 </section>
 
@@ -91,29 +118,59 @@ clarity("set","pagina","upsell-wiapy");
 
   <section class="sec">
     <h2>O que você recebe</h2>
-    <div class="cards">
-      <div class="card"><b>10 situações reais:</b> a sogra que manda na casa, a sua família que se mete, dinheiro para parentes, amigas, a ex, redes sociais, colega de trabalho, os amigos dele, conselho de todo mundo e a suspeita de outra.</div>
-      <div class="card"><b>Para cada uma:</b> o que está acontecendo, o que conversar com ele sem acusar, o limite certo e a frase pronta para dizer à pessoa.</div>
-      <div class="card"><b>Os combinados do casal:</b> um acordo pronto para vocês lerem juntos, e <b>7 orações de proteção</b> pelo casamento.</div>
+    <p style="text-align:center;font-size:15.5px;color:var(--suave);margin-bottom:10px">10 situações reais, cada uma com um caminho pronto:</p>
+    <div class="sit">
+      <span>A sogra que manda na casa</span><span>A sua família que se mete</span>
+      <span>Dinheiro para parentes</span><span>Amigas que dão palpite</span>
+      <span>A ex que não sai de cena</span><span>Redes sociais e celular</span>
+      <span>Colega de trabalho</span><span>Os amigos dele</span>
+      <span>Conselho de todo mundo</span><span>A suspeita de outra</span>
     </div>
+    <h2 style="font-size:23px;margin:22px 0 10px">Em cada situação, você encontra</h2>
+    <ul class="check">
+      <li><b>O que está acontecendo</b>, explicado sem culpa e sem drama.</li>
+      <li><b>O que conversar com ele</b>, com frases prontas que não soam como acusação.</li>
+      <li><b>O limite certo</b>, com base na Palavra.</li>
+      <li><b>O que dizer à pessoa</b> que está entrando demais, sem brigar com ninguém.</li>
+      <li>E no final: <b>os combinados do casal</b> para lerem juntos e <b>7 orações de proteção</b>.</li>
+    </ul>
     <div class="prova">
       <img src="blindando-trecho.jpg" alt="Página de dentro do guia: a sogra que manda na casa" width="641" height="600" loading="lazy">
       <p>Uma página de dentro do guia. São 26 páginas, para ler no celular ou imprimir.</p>
     </div>
   </section>
 
+  <section class="sec">
+    <h2>É para você se…</h2>
+    <ul class="check">
+      <li>Você sente que outras pessoas opinam mais no seu casamento do que vocês dois.</li>
+      <li>Vocês brigam por causa da família, de amigos ou do celular.</li>
+      <li>Você quer pôr limite, mas tem medo de virar a vilã.</li>
+      <li>Você quer que ele fique do seu lado sem precisar de guerra.</li>
+    </ul>
+  </section>
+
   <div class="final">
     <h2 style="font-size:25px">Adicione agora por <span style="color:var(--vinho)">R$ 7,90</span></h2>
     <ol class="passos">
-      <li>Toque no botão verde abaixo.</li>
+      <li>Toque no botão verde.</li>
       <li>Pague o Pix de R$ 7,90, do mesmo jeito que você acabou de fazer.</li>
-      <li>O guia chega no mesmo e-mail do seu diário.</li>
+      <li>O guia chega no seu e-mail, em PDF.</li>
     </ol>
     <div class="botoes">
-      <a href="#topo-oferta" style="display:block;background:#1F8A55;color:#fff;text-decoration:none;font-weight:600;font-size:17px;padding:17px 14px;border-radius:999px">SIM, QUERO PROTEGER MEU CASAMENTO</a>
+      <a class="cta" href="https://pay.wiapy.com/7p6yz5bJw1z">SIM, QUERO PROTEGER MEU CASAMENTO<small>adicionar por R$ 7,90 no Pix</small></a>
     </div>
     <p class="nota">Este preço só aparece nesta página, logo depois da compra.</p>
   </div>
+
+  <section class="sec" style="padding-top:0">
+    <h2>Dúvidas rápidas</h2>
+    <div class="faq">
+      <div><b>Já paguei o diário. Isso é outra compra?</b>Sim, é um guia separado, de R$ 7,90 no Pix. Seu diário já está garantido de qualquer jeito.</div>
+      <div><b>Como eu recebo?</b>Em PDF, no seu e-mail, logo depois que o Pix for confirmado. Dá para ler no celular ou imprimir.</div>
+      <div><b>E se eu não gostar?</b>Você tem 7 dias de garantia. É só pedir o reembolso.</div>
+    </div>
+  </section>
 
   <div class="garantia"><div class="selo">7 dias de garantia</div><p>Se não for para você, é só pedir o reembolso em até 7 dias. Seu diário continua com você.</p></div>
 </main>
@@ -121,5 +178,7 @@ clarity("set","pagina","upsell-wiapy");
 <footer><div class="wrap">Proteger o casamento não é controlar ninguém. Em caso de violência doméstica, ligue 180. Emergência: 190.</div></footer>
 
 
+<div class="fixo" id="fixo"><p>Blindando<b>R$ 7,90</b></p><a href="https://pay.wiapy.com/7p6yz5bJw1z">SIM, QUERO ADICIONAR</a></div>
+<script>(function(){var f=document.getElementById('fixo'),t=document.querySelector('.topo .cta');function u(){var r=t.getBoundingClientRect();f.classList.toggle('on',r.bottom<0)}addEventListener('scroll',u,{passive:true});u()})();</script>
 </body>
 </html>
