@@ -127,6 +127,9 @@ footer .aviso b{color:#fff}
 .pixb ol{margin:0 0 10px 20px}
 .pixb li{margin:4px 0;padding:0!important}
 .pixb li:before{content:none!important}
+.prova100{display:inline-block;background:#fff;border:1px solid rgba(122,31,51,.18);color:var(--vinho-esc);font-size:14px;font-weight:600;line-height:1.35;padding:7px 14px;border-radius:999px;margin:4px 0 14px;box-shadow:0 8px 18px -14px rgba(92,23,38,.5)}
+.prova100 span{color:#C9962B;letter-spacing:1px;margin-right:4px}
+.entrega{font-size:14.5px;color:var(--vinho-esc);font-weight:600;margin-top:10px}
 .anc{display:none}
 .pb .anc{display:block}
 .pb span.anc{display:inline}
@@ -210,8 +213,8 @@ footer .aviso b{color:#fff}
 window.OFERTA = /[?&]oferta=b(&|$)/.test(location.search)
   ? {preco: '14,90', valor: 14.90, link: 'https://pay.wiapy.com/x3T1DHZsICd'}
   : {preco: '9,90',  valor: 9.90,  link: 'https://pay.wiapy.com/6LBiAM1JTBM'};
-// Versão B: mesma página da versão A (bônus e tudo), só com preço e link de R$ 14,90 + âncora de R$ 39,90
-if (OFERTA.valor === 14.90) document.documentElement.classList.add('pb','vb');
+// Versão B: mesma estrutura da versão A, só muda preço (R$ 14,90 + âncora de R$ 39,90) e link do checkout
+if (OFERTA.valor === 14.90) document.documentElement.classList.add('pb');
 </script>
 <!-- Meta Pixel Code -->
 <script>
@@ -263,8 +266,10 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
       <p class="eyebrow">Diário de oração para esposas</p>
       <h1>Dá pra se sentir sozinha <em>dormindo do lado de alguém.</em></h1>
       <p class="lead">Quando o casamento esfria, a gente cansa de cobrar, de explicar, de esperar. O <b>21 Dias Orando Pelo Meu Casamento</b> é um lugar para levar tudo isso a Deus, em 10 minutos por dia.</p>
+      <p class="prova100"><span>★★★★★</span> Mais de 100 mulheres já oraram pelo casamento com este diário</p>
       <p class="anc anc-hero"><b style="color:var(--vinho)">Promoção de fim de ano:</b> de <s>R$&nbsp;39,90</s> por <b>R$&nbsp;14,90</b></p>
       <a class="btn cta" href="https://pay.wiapy.com/6LBiAM1JTBM">Quero começar hoje<small>R$ <span class="preco-txt">9,90</span> · acesso imediato</small></a>
+      <p class="entrega">📩 Acesso imediato no e-mail · 📱 Envio na hora pelo WhatsApp</p>
       <p class="mini">Pagamento via Pix · <b>+ 2 bônus grátis</b> · PDF para imprimir ou usar no celular</p>
     </div>
     <div class="foto"><a class="capa-link" href="#oferta" aria-label="Ver a oferta"><img fetchpriority="high" class="capa" src="capa.jpg" alt="Capa do diário 21 Dias Orando Pelo Meu Casamento" width="640" height="909"></a></div>
@@ -324,7 +329,7 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
   <div class="wrap center">
     <p class="eyebrow">Presente para você</p>
     <h2>Comprando hoje, você leva <em>2 bônus grátis.</em></h2>
-    <p class="sub">Junto com o diário, na mesma área de membros, sem pagar nada a mais.</p>
+    <p class="sub">Junto com o diário, no seu e-mail e no WhatsApp, sem pagar nada a mais.</p>
     <div class="bcards">
       <div class="bcard">
         <img src="jejum.jpg" alt="Capa do bônus Jejum de 3 Dias Pelo Meu Casamento" width="300" height="426" loading="lazy">
@@ -366,6 +371,7 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
   <div class="wrap center">
     <p class="eyebrow">O que dizem as leitoras</p>
     <h2>Mensagens de quem já está orando</h2>
+    <p class="prova100"><span>★★★★★</span> Mais de 100 mulheres já oraram pelo casamento com este diário</p>
     <div class="prints">
       <img src="depoimento1.jpg" alt="Depoimento: Temos que nos apegar a Deus sempre. Esse guia salvou o meu casamento de 10 anos." loading="lazy">
       <img src="depoimento2.jpg" alt="Depoimento: Meu marido estava tão distante. Estou no 14º dia de oração e já vi uma mudança grande. Graças a Deus." loading="lazy">
@@ -391,9 +397,10 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
         <li>Páginas para escrever os seus pedidos</li>
         <li><b>Bônus 1:</b> Jejum de 3 Dias Pelo Meu Casamento</li>
         <li><b>Bônus 2:</b> 7 Dias de Reconexão do Casal</li>
-        <li>Acesso imediato no seu e-mail</li>
+        <li>Acesso imediato no seu e-mail e envio na hora pelo WhatsApp</li>
       </ul>
       <a class="btn cta" href="https://pay.wiapy.com/6LBiAM1JTBM">Quero o diário + bônus<small>R$ <span class="preco-txt">9,90</span> · acesso imediato</small></a>
+      <p class="mini" style="margin-top:12px">★ Mais de 100 mulheres já oraram pelo casamento com este diário</p>
     </div>
     <div class="box oferta-b so-b">
       <p><span class="anc-tag">PROMOÇÃO DE FIM DE ANO</span></p>
@@ -419,7 +426,7 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
         <li>Pague o Pix pelo app do seu banco, copiando o código ou lendo o QR Code.</li>
         <li>Em poucos minutos, o acesso chega no seu e-mail.</li>
       </ol>
-      <p>🔒 Pagamento processado pela Cakto, plataforma segura de produtos digitais. Seus dados ficam protegidos.</p>
+      <p>🔒 Pagamento processado pela Wiapy, plataforma segura de produtos digitais. Seus dados ficam protegidos.</p>
     </div>
     <div class="garantia">
       <div class="selo">7 dias de garantia</div>
@@ -432,10 +439,10 @@ src="https://www.facebook.com/tr?id=2133556313945256&ev=PageView&noscript=1"
 <section class="faq" style="padding-top:0">
   <div class="wrap narrow">
     <h2 class="center">Perguntas frequentes</h2>
-    <details><summary>Como eu recebo o diário?</summary><p>Assim que o Pix é confirmado, você recebe no seu e-mail o acesso para abrir e baixar o PDF.</p></details>
+    <details><summary>Como eu recebo o diário?</summary><p>Na hora. Assim que o Pix é confirmado, você recebe o acesso no seu e-mail e também pelo WhatsApp, para abrir e baixar o PDF.</p></details>
     <details><summary>Serve se o meu casamento estiver bem?</summary><p>Serve sim. O diário é para orar pelo casamento em qualquer fase: para proteger o que está bom e restaurar o que está ferido.</p></details>
-    <details><summary>Como eu recebo os bônus?</summary><p>Os 2 bônus chegam junto com o diário, na mesma área de membros, sem custo extra.</p></details>
-    <details class="so-b"><summary>O pagamento é seguro?</summary><p>Sim. O pagamento é feito por Pix dentro da Cakto, uma plataforma segura de produtos digitais.</p></details>
+    <details><summary>Como eu recebo os bônus?</summary><p>Os 2 bônus chegam junto com o diário, no seu e-mail e no WhatsApp, sem custo extra.</p></details>
+    <details class="so-b"><summary>O pagamento é seguro?</summary><p>Sim. O pagamento é feito por Pix dentro da Wiapy, uma plataforma segura de produtos digitais.</p></details>
     <details class="so-b"><summary>Quanto tempo demora para chegar?</summary><p>Normalmente poucos minutos depois que o Pix é confirmado. Confira também a caixa de spam.</p></details>
     <details><summary>Preciso imprimir?</summary><p>Não. Você pode imprimir ou usar direto no celular.</p></details>
     </div>
